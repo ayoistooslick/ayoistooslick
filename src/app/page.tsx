@@ -73,7 +73,7 @@ export default function Home() {
         <div className="hero-copy">
           <p className="eyebrow"><span className="eyebrow-line" /> independent developer <span className="eyebrow-muted">/ warri, nigeria</span></p>
           <h1>i make<br /><span>software</span><br />that does things.</h1>
-          <p className="hero-description">i'm ayodele. i build products, developer tools and digital experiences. mostly curious, occasionally stubborn, always shipping.</p>
+          <p className="hero-description">i&apos;m ayodele. i build products, developer tools and digital experiences. mostly curious, occasionally stubborn, always shipping.</p>
           <div className="hero-actions">
             <a className="button button-primary" href="#work">explore my work <ArrowDown size={16} /></a>
             <a className="text-link" href="https://github.com/ayoistooslick" target="_blank" rel="noreferrer">github profile <ArrowUpRight size={15} /></a>
@@ -85,7 +85,7 @@ export default function Home() {
 
       <section className="work-section shell section" id="work">
         <div className="section-heading">
-          <div><p className="eyebrow">01 — selected work</p><h2>things i've<br /><span>put into the world.</span></h2></div>
+          <div><p className="eyebrow">01 — selected work</p><h2>things i&apos;ve<br /><span>put into the world.</span></h2></div>
           <p className="section-note">A few ongoing builds and experiments. Not everything is finished, and that is kind of the point.</p>
         </div>
         <div className="project-list">
@@ -110,7 +110,7 @@ export default function Home() {
         <div className="shell about-grid">
           <div><p className="eyebrow">02 — a little context</p><h2>curiosity<br />is the <span>runtime.</span></h2></div>
           <div className="about-copy">
-            <p>i'm Ayodele Ayokunle David, an independent developer from Warri, Delta State. i like taking messy problems and turning them into software people can actually use.</p>
+            <p>i&apos;m Ayodele Ayokunle David, an independent developer from Warri, Delta State. i like taking messy problems and turning them into software people can actually use.</p>
             <p>my work moves between product engineering, language tooling, education and the occasional experiment that probably started as a late-night idea.</p>
             <div className="toolkit"><span>currently working with</span><div>TypeScript <i /> React <i /> Next.js <i /> Node.js <i /> PostgreSQL <i /> Supabase <i /> Godot <i /> Three.js</div></div>
           </div>
