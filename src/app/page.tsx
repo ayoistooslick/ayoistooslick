@@ -119,7 +119,7 @@ export default function Home() {
 
       <section className="contact-section shell section" id="contact">
         <p className="eyebrow">03 — elsewhere on the internet</p>
-        <div className="contact-heading"><h2>have a good<br /><span>one to build?</span></h2><a href="https://github.com/ayoistooslick" className="contact-cta" target="_blank" rel="noreferrer">let's connect <ArrowUpRight size={19} /></a></div>
+        <div className="contact-heading"><h2>have a good<br /><span>one to build?</span></h2><a href="https://github.com/ayoistooslick" className="contact-cta" target="_blank" rel="noreferrer">let&apos;s connect <ArrowUpRight size={19} /></a></div>
         <div className="social-row">{socials.map(({ label, href, icon: Icon }) => <a key={label} href={href} target="_blank" rel="noreferrer"><Icon size={17} /> {label} <ArrowUpRight size={13} /></a>)}</div>
       </section>
 
