@@ -2,6 +2,7 @@
 
 import { Canvas, useFrame } from "@react-three/fiber";
 import { useRef } from "react";
+import { useReducedMotion } from "motion/react";
 import * as THREE from "three";
 
 function Core() {
@@ -69,9 +70,11 @@ function Particles() {
 }
 
 export default function HeroScene() {
+  const reduceMotion = useReducedMotion();
+
   return (
     <div className="hero-scene" aria-hidden="true">
-      <Canvas camera={{ position: [0, 0, 7], fov: 42 }} dpr={[1, 1.5]} gl={{ alpha: true, antialias: true }}>
+      <Canvas camera={{ position: [0, 0, 7], fov: 42 }} dpr={[1, 1.5]} frameloop={reduceMotion ? "demand" : "always"} fallback={<div className="scene-fallback" aria-hidden="true" />} gl={{ alpha: true, antialias: true }}>
         <ambientLight intensity={0.8} />
         <pointLight position={[4, 3, 5]} intensity={32} color="#b8f36b" />
         <pointLight position={[-4, -2, 2]} intensity={12} color="#8aa4ff" />
