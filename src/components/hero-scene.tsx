@@ -26,7 +26,7 @@ function Core() {
         <icosahedronGeometry args={[1.25, 2]} />
         <meshPhysicalMaterial color="#b8f36b" metalness={0.25} roughness={0.12} transmission={0.72} thickness={1.2} transparent opacity={0.82} />
       </mesh>
-      <mesh ref={ring.current ? undefined : ring} rotation={[1.1, 0.25, 0.2]}>
+      <mesh ref={ring} rotation={[1.1, 0.25, 0.2]}>
         <torusGeometry args={[1.8, 0.012, 12, 180]} />
         <meshBasicMaterial color="#b8f36b" transparent opacity={0.7} />
       </mesh>
