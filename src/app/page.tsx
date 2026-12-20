@@ -1,3 +1,5 @@
+"use client";
+
 import dynamic from "next/dynamic";
 import { ArrowDown, ArrowUpRight, Github, Linkedin, MoveUpRight } from "lucide-react";
 
